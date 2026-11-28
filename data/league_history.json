@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T14:11:35.720592Z",
+  "generated_at": "2026-11-28T13:54:56.277319Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -7013,18 +7013,18 @@
               "player": "Germie Bernard",
               "from_team": "South-of-America Scallywags",
               "to_team": "Glendale Guinea Pigs",
-              "points_since_trade": 19.0,
-              "games_since_trade": 3,
-              "ppg_since_trade": 6.33
+              "points_since_trade": 25.8,
+              "games_since_trade": 4,
+              "ppg_since_trade": 6.45
             }
           ],
           "verdict": {
             "side_totals": {
-              "Glendale Guinea Pigs": 186.76,
+              "Glendale Guinea Pigs": 193.56,
               "South-of-America Scallywags": 59.3
             },
             "leader_team": "Glendale Guinea Pigs",
-            "margin": 127.46
+            "margin": 134.26
           },
           "records_since_trade": {
             "South-of-America Scallywags": {
@@ -7119,18 +7119,18 @@
               "player": "DK Metcalf",
               "from_team": "O'Malleys Alley Cats",
               "to_team": "TRUNDLE NATION",
-              "points_since_trade": 45.9,
-              "games_since_trade": 5,
-              "ppg_since_trade": 9.18
+              "points_since_trade": 58.5,
+              "games_since_trade": 6,
+              "ppg_since_trade": 9.75
             }
           ],
           "verdict": {
             "side_totals": {
-              "TRUNDLE NATION": 109.12,
+              "TRUNDLE NATION": 121.72,
               "O'Malleys Alley Cats": 77.5
             },
             "leader_team": "TRUNDLE NATION",
-            "margin": 31.62
+            "margin": 44.22
           },
           "records_since_trade": {
             "O'Malleys Alley Cats": {

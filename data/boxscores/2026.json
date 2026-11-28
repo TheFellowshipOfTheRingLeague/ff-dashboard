@@ -13746,7 +13746,7 @@
         "is_playoff": false,
         "home": {
           "owner": "McGowin Jernigan",
-          "score": 86.2,
+          "score": 96.5,
           "lineup": [
             {
               "name": "Saquon Barkley",
@@ -13774,7 +13774,7 @@
               "position": "WR",
               "slot": "WR",
               "pro_team": "DEN",
-              "points": 0
+              "points": 10.3
             },
             {
               "name": "Jadarian Price",
@@ -13809,7 +13809,7 @@
               "position": "WR",
               "slot": "BE",
               "pro_team": "PIT",
-              "points": 0
+              "points": 12.6
             },
             {
               "name": "Jakobi Meyers",
@@ -13851,7 +13851,7 @@
               "position": "QB",
               "slot": "BE",
               "pro_team": "DEN",
-              "points": 0
+              "points": 1.46
             },
             {
               "name": "J.J. McCarthy",
@@ -13890,7 +13890,7 @@
             {
               "name": "Bhayshul Tuten",
               "position": "RB",
-              "slot": "RB/WR/TE",
+              "slot": "BE",
               "pro_team": "JAX",
               "points": 0
             },
@@ -13904,7 +13904,7 @@
             {
               "name": "Parker Washington",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "JAX",
               "points": 0
             },
@@ -13953,7 +13953,7 @@
             {
               "name": "Chris Rodriguez Jr.",
               "position": "RB",
-              "slot": "BE",
+              "slot": "RB/WR/TE",
               "pro_team": "JAX",
               "points": 0
             },
@@ -13967,7 +13967,7 @@
             {
               "name": "Carnell Tate",
               "position": "WR",
-              "slot": "BE",
+              "slot": "WR",
               "pro_team": "TEN",
               "points": 0
             },
@@ -13993,7 +13993,7 @@
         "is_playoff": false,
         "home": {
           "owner": "Thomas Silas",
-          "score": 49.1,
+          "score": 75.1,
           "lineup": [
             {
               "name": "CeeDee Lamb",
@@ -14084,7 +14084,7 @@
               "position": "D/ST",
               "slot": "D/ST",
               "pro_team": "PIT",
-              "points": 0
+              "points": 26.0
             },
             {
               "name": "Brian Robinson Jr.",
@@ -14111,7 +14111,7 @@
         },
         "away": {
           "owner": "Austin Solomom",
-          "score": 34.82,
+          "score": 40.42,
           "lineup": [
             {
               "name": "Kenneth Walker III",
@@ -14160,7 +14160,7 @@
               "position": "RB",
               "slot": "RB",
               "pro_team": "PIT",
-              "points": 0
+              "points": 5.6
             },
             {
               "name": "Dak Prescott",
@@ -14223,7 +14223,7 @@
               "position": "WR",
               "slot": "BE",
               "pro_team": "DEN",
-              "points": 0
+              "points": 8.2
             }
           ]
         },
@@ -14391,7 +14391,7 @@
             {
               "name": "Brenton Strange",
               "position": "TE",
-              "slot": "BE",
+              "slot": "TE",
               "pro_team": "JAX",
               "points": 0
             },
@@ -14405,7 +14405,7 @@
             {
               "name": "Darren Waller",
               "position": "TE",
-              "slot": "TE",
+              "slot": "BE",
               "pro_team": "CAR",
               "points": 0
             },
@@ -14487,7 +14487,7 @@
         "is_playoff": false,
         "home": {
           "owner": "Jasper Bowles",
-          "score": 56.4,
+          "score": 64.4,
           "lineup": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -14557,7 +14557,7 @@
               "position": "D/ST",
               "slot": "D/ST",
               "pro_team": "DEN",
-              "points": 0
+              "points": 8.0
             },
             {
               "name": "Zach Charbonnet",
@@ -14811,7 +14811,7 @@
               "position": "RB",
               "slot": "BE",
               "pro_team": "PIT",
-              "points": 0
+              "points": 6.4
             },
             {
               "name": "KC Concepcion",
@@ -14832,7 +14832,7 @@
               "position": "WR",
               "slot": "BE",
               "pro_team": "DEN",
-              "points": 0
+              "points": 1.4
             },
             {
               "name": "Kyle Pitts Sr.",
@@ -14859,7 +14859,7 @@
         },
         "away": {
           "owner": "Jake Turner",
-          "score": 16.5,
+          "score": 31.7,
           "lineup": [
             {
               "name": "Ja'Marr Chase",
@@ -14922,7 +14922,7 @@
               "position": "RB",
               "slot": "RB",
               "pro_team": "DEN",
-              "points": 0
+              "points": 15.2
             },
             {
               "name": "Makai Lemon",
@@ -14943,7 +14943,7 @@
               "position": "WR",
               "slot": "BE",
               "pro_team": "PIT",
-              "points": 0
+              "points": 6.8
             },
             {
               "name": "Chase Brown",
