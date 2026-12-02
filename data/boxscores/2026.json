@@ -15002,7 +15002,7 @@
             {
               "name": "Garrett Wilson",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "NYJ",
               "points": 0
             },
@@ -15051,7 +15051,7 @@
             {
               "name": "Xavier Worthy",
               "position": "WR",
-              "slot": "BE",
+              "slot": "WR",
               "pro_team": "KC",
               "points": 0
             },
@@ -15113,7 +15113,7 @@
             {
               "name": "Saquon Barkley",
               "position": "RB",
-              "slot": "RB/WR/TE",
+              "slot": "BE",
               "pro_team": "PHI",
               "points": 0
             },
@@ -15134,7 +15134,7 @@
             {
               "name": "Jaylen Waddle",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "DEN",
               "points": 0
             },
@@ -15155,14 +15155,14 @@
             {
               "name": "Jordan Addison",
               "position": "WR",
-              "slot": "BE",
+              "slot": "WR",
               "pro_team": "MIN",
               "points": 0
             },
             {
               "name": "Jacory Croskey-Merritt",
               "position": "RB",
-              "slot": "BE",
+              "slot": "RB/WR/TE",
               "pro_team": "WSH",
               "points": 0
             },
@@ -15185,13 +15185,6 @@
               "position": "TE",
               "slot": "BE",
               "pro_team": "CLE",
-              "points": 0
-            },
-            {
-              "name": "Jaguars D/ST",
-              "position": "D/ST",
-              "slot": "D/ST",
-              "pro_team": "JAX",
               "points": 0
             },
             {
@@ -15220,6 +15213,13 @@
               "position": "QB",
               "slot": "QB",
               "pro_team": "NYG",
+              "points": 0
+            },
+            {
+              "name": "Eagles D/ST",
+              "position": "D/ST",
+              "slot": "D/ST",
+              "pro_team": "PHI",
               "points": 0
             }
           ]
@@ -15336,6 +15336,13 @@
               "slot": "BE",
               "pro_team": "KC",
               "points": 0
+            },
+            {
+              "name": "Sam Darnold",
+              "position": "QB",
+              "slot": "BE",
+              "pro_team": "SEA",
+              "points": 0
             }
           ]
         },
@@ -15414,13 +15421,6 @@
               "points": 0
             },
             {
-              "name": "J.K. Dobbins",
-              "position": "RB",
-              "slot": "BE",
-              "pro_team": "DEN",
-              "points": 0
-            },
-            {
               "name": "Dallas Goedert",
               "position": "TE",
               "slot": "BE",
@@ -15442,13 +15442,6 @@
               "points": 0
             },
             {
-              "name": "Malik Washington",
-              "position": "WR",
-              "slot": "BE",
-              "pro_team": "MIA",
-              "points": 0
-            },
-            {
               "name": "Aaron Jones Sr.",
               "position": "RB",
               "slot": "BE",
@@ -15456,10 +15449,24 @@
               "points": 0
             },
             {
-              "name": "Rams D/ST",
+              "name": "Buccaneers D/ST",
               "position": "D/ST",
               "slot": "D/ST",
-              "pro_team": "LAR",
+              "pro_team": "TB",
+              "points": 0
+            },
+            {
+              "name": "Malachi Fields",
+              "position": "WR",
+              "slot": "BE",
+              "pro_team": "NYG",
+              "points": 0
+            },
+            {
+              "name": "Austin Ekeler",
+              "position": "RB",
+              "slot": "BE",
+              "pro_team": "WSH",
               "points": 0
             }
           ]
@@ -15475,21 +15482,21 @@
             {
               "name": "Kenneth Walker III",
               "position": "RB",
-              "slot": "BE",
+              "slot": "RB",
               "pro_team": "KC",
               "points": 0
             },
             {
               "name": "Derrick Henry",
               "position": "RB",
-              "slot": "RB",
+              "slot": "BE",
               "pro_team": "BAL",
               "points": 0
             },
             {
               "name": "Zay Flowers",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "BAL",
               "points": 0
             },
@@ -15559,21 +15566,21 @@
             {
               "name": "Chimere Dike",
               "position": "WR",
-              "slot": "BE",
+              "slot": "WR",
               "pro_team": "TEN",
               "points": 0
             },
             {
               "name": "Tre Tucker",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "LV",
               "points": 0
             },
             {
               "name": "Pat Bryant",
               "position": "WR",
-              "slot": "BE",
+              "slot": "WR",
               "pro_team": "DEN",
               "points": 0
             },
@@ -15703,10 +15710,10 @@
               "points": 0
             },
             {
-              "name": "Deshaun Watson",
+              "name": "Joe Milton III",
               "position": "QB",
               "slot": "BE",
-              "pro_team": "CLE",
+              "pro_team": "PHI",
               "points": 0
             }
           ]
@@ -15882,7 +15889,7 @@
             {
               "name": "Deebo Samuel Sr.",
               "position": "WR",
-              "slot": "BE",
+              "slot": "RB/WR/TE",
               "pro_team": "SF",
               "points": 0
             },
@@ -15945,7 +15952,7 @@
             {
               "name": "Dylan Sampson",
               "position": "RB",
-              "slot": "RB/WR/TE",
+              "slot": "BE",
               "pro_team": "CLE",
               "points": 0
             },
@@ -16101,7 +16108,7 @@
             {
               "name": "Omarion Hampton",
               "position": "RB",
-              "slot": "BE",
+              "slot": "RB",
               "pro_team": "LAC",
               "points": 0
             },
@@ -16115,7 +16122,7 @@
             {
               "name": "Emeka Egbuka",
               "position": "WR",
-              "slot": "BE",
+              "slot": "WR",
               "pro_team": "TB",
               "points": 0
             },
@@ -16178,14 +16185,14 @@
             {
               "name": "Chase Brown",
               "position": "RB",
-              "slot": "RB",
+              "slot": "BE",
               "pro_team": "CIN",
               "points": 0
             },
             {
               "name": "Caleb Douglas",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "MIA",
               "points": 0
             },

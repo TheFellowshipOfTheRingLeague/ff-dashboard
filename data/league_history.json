@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:57:17.545147Z",
+  "generated_at": "2026-12-02T15:08:30.646977Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -7261,6 +7261,60 @@
         }
       ],
       "waiver_adds": [
+        {
+          "date": "2026-12-02T08:15:47.920000Z",
+          "team": "The Laestrygonian Giants",
+          "owner": "Carly Schnable",
+          "player_added": "Austin Ekeler",
+          "player_dropped": "J.K. Dobbins",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-02T08:15:47.920000Z",
+          "team": "The Laestrygonian Giants",
+          "owner": "Carly Schnable",
+          "player_added": "Malachi Fields",
+          "player_dropped": "Malik Washington",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-02T08:15:47.920000Z",
+          "team": "Pepperdine Pangolins",
+          "owner": "Jasper Bowles",
+          "player_added": "Joe Milton III",
+          "player_dropped": "Deshaun Watson",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-02T08:15:47.920000Z",
+          "team": "TRUNDLE NATION",
+          "owner": "McGowin Jernigan",
+          "player_added": "Eagles D/ST",
+          "player_dropped": "Jaguars D/ST",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-02T08:15:47.920000Z",
+          "team": "The Laestrygonian Giants",
+          "owner": "Carly Schnable",
+          "player_added": "Buccaneers D/ST",
+          "player_dropped": "Rams D/ST",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-02T08:15:47.920000Z",
+          "team": "Woodland Powerbottoms",
+          "owner": "Thomas Goodroe",
+          "player_added": "Sam Darnold",
+          "player_dropped": null,
+          "type": "Waiver",
+          "bid_amount": 0
+        },
         {
           "date": "2026-12-01T14:45:43.492000Z",
           "team": "Woodland Powerbottoms",
