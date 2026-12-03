@@ -12322,7 +12322,7 @@
               "name": "J.K. Dobbins",
               "position": "RB",
               "slot": "BE",
-              "pro_team": "DEN",
+              "pro_team": "None",
               "points": 0
             },
             {
@@ -15051,7 +15051,7 @@
             {
               "name": "Xavier Worthy",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "KC",
               "points": 0
             },
@@ -15102,6 +15102,13 @@
               "position": "WR",
               "slot": "BE",
               "pro_team": "IND",
+              "points": 0
+            },
+            {
+              "name": "Konata Mumpfield",
+              "position": "WR",
+              "slot": "WR",
+              "pro_team": "LAR",
               "points": 0
             }
           ]
@@ -15155,7 +15162,7 @@
             {
               "name": "Jordan Addison",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "MIN",
               "points": 0
             },
@@ -15169,7 +15176,7 @@
             {
               "name": "DK Metcalf",
               "position": "WR",
-              "slot": "BE",
+              "slot": "WR",
               "pro_team": "PIT",
               "points": 0
             },
@@ -15284,7 +15291,7 @@
             {
               "name": "Trevor Lawrence",
               "position": "QB",
-              "slot": "QB",
+              "slot": "BE",
               "pro_team": "JAX",
               "points": 0
             },
@@ -15340,7 +15347,7 @@
             {
               "name": "Sam Darnold",
               "position": "QB",
-              "slot": "BE",
+              "slot": "QB",
               "pro_team": "SEA",
               "points": 0
             }
@@ -15503,7 +15510,7 @@
             {
               "name": "Colston Loveland",
               "position": "TE",
-              "slot": "TE",
+              "slot": "BE",
               "pro_team": "CHI",
               "points": 0
             },
@@ -15538,7 +15545,7 @@
             {
               "name": "Jordan Mason",
               "position": "RB",
-              "slot": "BE",
+              "slot": "RB/WR/TE",
               "pro_team": "MIN",
               "points": 0
             },
@@ -15559,7 +15566,7 @@
             {
               "name": "Travis Etienne Jr.",
               "position": "RB",
-              "slot": "RB/WR/TE",
+              "slot": "BE",
               "pro_team": "NO",
               "points": 0
             },
@@ -15571,13 +15578,6 @@
               "points": 0
             },
             {
-              "name": "Tre Tucker",
-              "position": "WR",
-              "slot": "BE",
-              "pro_team": "LV",
-              "points": 0
-            },
-            {
               "name": "Pat Bryant",
               "position": "WR",
               "slot": "WR",
@@ -15585,10 +15585,17 @@
               "points": 0
             },
             {
-              "name": "Chargers D/ST",
+              "name": "Bengals D/ST",
               "position": "D/ST",
               "slot": "D/ST",
-              "pro_team": "LAC",
+              "pro_team": "CIN",
+              "points": 0
+            },
+            {
+              "name": "Mike Gesicki",
+              "position": "TE",
+              "slot": "TE",
+              "pro_team": "CIN",
               "points": 0
             }
           ]
@@ -15642,7 +15649,7 @@
             {
               "name": "Caleb Williams",
               "position": "QB",
-              "slot": "QB",
+              "slot": "BE",
               "pro_team": "CHI",
               "points": 0
             },
@@ -15712,7 +15719,7 @@
             {
               "name": "Joe Milton III",
               "position": "QB",
-              "slot": "BE",
+              "slot": "QB",
               "pro_team": "PHI",
               "points": 0
             }
@@ -16053,7 +16060,7 @@
             {
               "name": "Breece Hall",
               "position": "RB",
-              "slot": "RB",
+              "slot": "BE",
               "pro_team": "NYJ",
               "points": 0
             },
@@ -16062,13 +16069,6 @@
               "position": "WR",
               "slot": "WR",
               "pro_team": "WSH",
-              "points": 0
-            },
-            {
-              "name": "Seth McGowan",
-              "position": "RB",
-              "slot": "BE",
-              "pro_team": "IND",
               "points": 0
             },
             {
@@ -16090,6 +16090,13 @@
               "position": "WR",
               "slot": "RB/WR/TE",
               "pro_team": "JAX",
+              "points": 0
+            },
+            {
+              "name": "Samaje Perine",
+              "position": "RB",
+              "slot": "RB",
+              "pro_team": "CIN",
               "points": 0
             }
           ]
@@ -16115,7 +16122,7 @@
             {
               "name": "Brock Bowers",
               "position": "TE",
-              "slot": "BE",
+              "slot": "IR",
               "pro_team": "LV",
               "points": 0
             },
@@ -16150,7 +16157,7 @@
             {
               "name": "Woody Marks",
               "position": "RB",
-              "slot": "IR",
+              "slot": "BE",
               "pro_team": "HOU",
               "points": 0
             },

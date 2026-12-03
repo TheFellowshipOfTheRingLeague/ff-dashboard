@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:08:30.646977Z",
+  "generated_at": "2026-12-03T15:14:25.909539Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -7261,6 +7261,51 @@
         }
       ],
       "waiver_adds": [
+        {
+          "date": "2026-12-03T02:36:51.862000Z",
+          "team": "Marietta Money Launderers",
+          "owner": "Austin Solomom",
+          "player_added": "Mike Gesicki",
+          "player_dropped": "Sam Roush",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-03T01:54:34.578000Z",
+          "team": "South-of-America Scallywags",
+          "owner": "Matthew Hitpas",
+          "player_added": "Samaje Perine",
+          "player_dropped": "Seth McGowan",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-02T23:36:37.925000Z",
+          "team": "Louisiana Nole Jackets",
+          "owner": "Thomas Silas",
+          "player_added": "Konata Mumpfield",
+          "player_dropped": null,
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-02T21:19:58.755000Z",
+          "team": "Marietta Money Launderers",
+          "owner": "Austin Solomom",
+          "player_added": "Bengals D/ST",
+          "player_dropped": "Chargers D/ST",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-02T21:16:30.410000Z",
+          "team": "Marietta Money Launderers",
+          "owner": "Austin Solomom",
+          "player_added": "Sam Roush",
+          "player_dropped": "Tre Tucker",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
         {
           "date": "2026-12-02T08:15:47.920000Z",
           "team": "The Laestrygonian Giants",
