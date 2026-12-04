@@ -14990,7 +14990,7 @@
         "is_playoff": false,
         "home": {
           "owner": "Thomas Silas",
-          "score": 0,
+          "score": 6.3,
           "lineup": [
             {
               "name": "CeeDee Lamb",
@@ -15053,7 +15053,7 @@
               "position": "WR",
               "slot": "BE",
               "pro_team": "KC",
-              "points": 0
+              "points": 8.5
             },
             {
               "name": "Rachaad White",
@@ -15109,7 +15109,7 @@
               "position": "WR",
               "slot": "WR",
               "pro_team": "LAR",
-              "points": 0
+              "points": 6.3
             }
           ]
         },
@@ -15134,7 +15134,7 @@
             {
               "name": "Javonte Williams",
               "position": "RB",
-              "slot": "RB",
+              "slot": "RB/WR/TE",
               "pro_team": "DAL",
               "points": 0
             },
@@ -15169,7 +15169,7 @@
             {
               "name": "Jacory Croskey-Merritt",
               "position": "RB",
-              "slot": "RB/WR/TE",
+              "slot": "RB",
               "pro_team": "WSH",
               "points": 0
             },
@@ -15209,24 +15209,24 @@
               "points": 0
             },
             {
-              "name": "Bo Nix",
-              "position": "QB",
-              "slot": "BE",
-              "pro_team": "DEN",
-              "points": 0
-            },
-            {
-              "name": "J.J. McCarthy",
-              "position": "QB",
-              "slot": "QB",
-              "pro_team": "NYG",
-              "points": 0
-            },
-            {
               "name": "Eagles D/ST",
               "position": "D/ST",
               "slot": "D/ST",
               "pro_team": "PHI",
+              "points": 0
+            },
+            {
+              "name": "Cam Ward",
+              "position": "QB",
+              "slot": "QB",
+              "pro_team": "TEN",
+              "points": 0
+            },
+            {
+              "name": "De'Zhaun Stribling",
+              "position": "WR",
+              "slot": "IR",
+              "pro_team": "SF",
               "points": 0
             }
           ]
@@ -15263,7 +15263,7 @@
             {
               "name": "Bhayshul Tuten",
               "position": "RB",
-              "slot": "RB",
+              "slot": "BE",
               "pro_team": "JAX",
               "points": 0
             },
@@ -15319,7 +15319,7 @@
             {
               "name": "Chris Rodriguez Jr.",
               "position": "RB",
-              "slot": "BE",
+              "slot": "RB",
               "pro_team": "JAX",
               "points": 0
             },
@@ -15342,7 +15342,7 @@
               "position": "RB",
               "slot": "BE",
               "pro_team": "KC",
-              "points": 0
+              "points": 6.0
             },
             {
               "name": "Sam Darnold",
@@ -15381,7 +15381,7 @@
             {
               "name": "Cam Skattebo",
               "position": "RB",
-              "slot": "RB",
+              "slot": "BE",
               "pro_team": "NYG",
               "points": 0
             },
@@ -15395,7 +15395,7 @@
             {
               "name": "DJ Moore",
               "position": "WR",
-              "slot": "BE",
+              "slot": "RB/WR/TE",
               "pro_team": "BUF",
               "points": 0
             },
@@ -15416,7 +15416,7 @@
             {
               "name": "Chuba Hubbard",
               "position": "RB",
-              "slot": "RB/WR/TE",
+              "slot": "RB",
               "pro_team": "CAR",
               "points": 0
             },
@@ -15484,14 +15484,14 @@
         "is_playoff": false,
         "home": {
           "owner": "Austin Solomom",
-          "score": 0,
+          "score": 19.0,
           "lineup": [
             {
               "name": "Kenneth Walker III",
               "position": "RB",
               "slot": "RB",
               "pro_team": "KC",
-              "points": 0
+              "points": 19.0
             },
             {
               "name": "Derrick Henry",
@@ -15545,15 +15545,8 @@
             {
               "name": "Jordan Mason",
               "position": "RB",
-              "slot": "RB/WR/TE",
-              "pro_team": "MIN",
-              "points": 0
-            },
-            {
-              "name": "Kyle Monangai",
-              "position": "RB",
               "slot": "BE",
-              "pro_team": "CHI",
+              "pro_team": "MIN",
               "points": 0
             },
             {
@@ -15566,7 +15559,7 @@
             {
               "name": "Travis Etienne Jr.",
               "position": "RB",
-              "slot": "BE",
+              "slot": "RB/WR/TE",
               "pro_team": "NO",
               "points": 0
             },
@@ -15597,12 +15590,19 @@
               "slot": "TE",
               "pro_team": "CIN",
               "points": 0
+            },
+            {
+              "name": "Denzel Boston",
+              "position": "WR",
+              "slot": "BE",
+              "pro_team": "CLE",
+              "points": 0
             }
           ]
         },
         "away": {
           "owner": "Jasper Bowles",
-          "score": 0,
+          "score": 6.4,
           "lineup": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -15658,7 +15658,7 @@
               "position": "TE",
               "slot": "TE",
               "pro_team": "KC",
-              "points": 0
+              "points": 6.4
             },
             {
               "name": "Josh Jacobs",
@@ -15731,7 +15731,7 @@
         "is_playoff": false,
         "home": {
           "owner": "Jake Brown",
-          "score": 0,
+          "score": 14.0,
           "lineup": [
             {
               "name": "Chris Olave",
@@ -15759,7 +15759,7 @@
               "position": "RB",
               "slot": "RB",
               "pro_team": "LAR",
-              "points": 0
+              "points": 14.0
             },
             {
               "name": "Brenton Strange",
@@ -15787,7 +15787,7 @@
               "position": "WR",
               "slot": "BE",
               "pro_team": "KC",
-              "points": 0
+              "points": 16.6
             },
             {
               "name": "Bryce Young",
@@ -15846,10 +15846,10 @@
               "points": 0
             },
             {
-              "name": "Panthers D/ST",
+              "name": "Lions D/ST",
               "position": "D/ST",
               "slot": "D/ST",
-              "pro_team": "CAR",
+              "pro_team": "DET",
               "points": 0
             }
           ]
@@ -15891,7 +15891,7 @@
               "position": "QB",
               "slot": "BE",
               "pro_team": "LAR",
-              "points": 0
+              "points": 12.24
             },
             {
               "name": "Deebo Samuel Sr.",
@@ -15978,12 +15978,12 @@
         "is_playoff": false,
         "home": {
           "owner": "Matthew Hitpas",
-          "score": 0,
+          "score": 9.2,
           "lineup": [
             {
               "name": "Jonathan Taylor",
               "position": "RB",
-              "slot": "RB",
+              "slot": "BE",
               "pro_team": "IND",
               "points": 0
             },
@@ -15992,7 +15992,7 @@
               "position": "WR",
               "slot": "WR",
               "pro_team": "KC",
-              "points": 0
+              "points": 9.2
             },
             {
               "name": "Tee Higgins",
@@ -16023,13 +16023,6 @@
               "points": 0
             },
             {
-              "name": "Denzel Boston",
-              "position": "WR",
-              "slot": "BE",
-              "pro_team": "CLE",
-              "points": 0
-            },
-            {
               "name": "Kirk Cousins",
               "position": "QB",
               "slot": "QB",
@@ -16051,13 +16044,6 @@
               "points": 0
             },
             {
-              "name": "Omar Cooper Jr.",
-              "position": "WR",
-              "slot": "BE",
-              "pro_team": "NYJ",
-              "points": 0
-            },
-            {
               "name": "Breece Hall",
               "position": "RB",
               "slot": "BE",
@@ -16067,7 +16053,7 @@
             {
               "name": "Antonio Williams",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "WSH",
               "points": 0
             },
@@ -16098,12 +16084,26 @@
               "slot": "RB",
               "pro_team": "CIN",
               "points": 0
+            },
+            {
+              "name": "Kyle Monangai",
+              "position": "RB",
+              "slot": "RB",
+              "pro_team": "CHI",
+              "points": 0
+            },
+            {
+              "name": "Treylon Burks",
+              "position": "WR",
+              "slot": "WR",
+              "pro_team": "WSH",
+              "points": 0
             }
           ]
         },
         "away": {
           "owner": "Jake Turner",
-          "score": 0,
+          "score": 2.5,
           "lineup": [
             {
               "name": "Ja'Marr Chase",
@@ -16145,7 +16145,7 @@
               "position": "QB",
               "slot": "BE",
               "pro_team": "KC",
-              "points": 0
+              "points": 14.2
             },
             {
               "name": "Vikings D/ST",
@@ -16208,7 +16208,7 @@
               "position": "RB",
               "slot": "RB/WR/TE",
               "pro_team": "LAR",
-              "points": 0
+              "points": 2.5
             },
             {
               "name": "Tank Dell",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:14:25.909539Z",
+  "generated_at": "2026-12-04T21:18:18.062263Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -6739,6 +6739,37 @@
       ],
       "trades": [
         {
+          "date": "2026-12-04T01:03:32.869000Z",
+          "teams_involved": [
+            "Marietta Money Launderers",
+            "South-of-America Scallywags"
+          ],
+          "team_owners": {
+            "Marietta Money Launderers": "Austin Solomom",
+            "South-of-America Scallywags": "Matthew Hitpas"
+          },
+          "items": [
+            {
+              "player": "Kyle Monangai",
+              "from_team": "Marietta Money Launderers",
+              "to_team": "South-of-America Scallywags",
+              "points_since_trade": 0.0,
+              "games_since_trade": 0,
+              "ppg_since_trade": null
+            },
+            {
+              "player": "Denzel Boston",
+              "from_team": "South-of-America Scallywags",
+              "to_team": "Marietta Money Launderers",
+              "points_since_trade": 0.0,
+              "games_since_trade": 0,
+              "ppg_since_trade": null
+            }
+          ],
+          "verdict": null,
+          "records_since_trade": {}
+        },
+        {
           "date": "2026-11-10T16:41:14.940000Z",
           "teams_involved": [
             "TRUNDLE NATION",
@@ -6859,9 +6890,9 @@
               "player": "Kyren Williams",
               "from_team": "O'Malleys Alley Cats",
               "to_team": "Glendale Guinea Pigs",
-              "points_since_trade": 43.7,
-              "games_since_trade": 4,
-              "ppg_since_trade": 10.93
+              "points_since_trade": 46.2,
+              "games_since_trade": 5,
+              "ppg_since_trade": 9.24
             },
             {
               "player": "Tony Pollard",
@@ -6882,11 +6913,11 @@
           ],
           "verdict": {
             "side_totals": {
-              "Glendale Guinea Pigs": 43.7,
+              "Glendale Guinea Pigs": 46.2,
               "O'Malleys Alley Cats": 114.2
             },
             "leader_team": "O'Malleys Alley Cats",
-            "margin": 70.5
+            "margin": 68.0
           },
           "records_since_trade": {
             "O'Malleys Alley Cats": {
@@ -7176,18 +7207,18 @@
               "player": "Josh Downs",
               "from_team": "Woodland Powerbottoms",
               "to_team": "O'Malleys Alley Cats",
-              "points_since_trade": 57.7,
-              "games_since_trade": 7,
-              "ppg_since_trade": 8.24
+              "points_since_trade": 74.3,
+              "games_since_trade": 8,
+              "ppg_since_trade": 9.29
             }
           ],
           "verdict": {
             "side_totals": {
-              "O'Malleys Alley Cats": 182.88,
+              "O'Malleys Alley Cats": 199.48,
               "Woodland Powerbottoms": 0.0
             },
             "leader_team": "O'Malleys Alley Cats",
-            "margin": 182.88
+            "margin": 199.48
           },
           "records_since_trade": {
             "Woodland Powerbottoms": {
@@ -7261,6 +7292,42 @@
         }
       ],
       "waiver_adds": [
+        {
+          "date": "2026-12-04T01:04:52.871000Z",
+          "team": "South-of-America Scallywags",
+          "owner": "Matthew Hitpas",
+          "player_added": "Treylon Burks",
+          "player_dropped": "Omar Cooper Jr.",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-03T21:28:05.118000Z",
+          "team": "O'Malleys Alley Cats",
+          "owner": "Jake Brown",
+          "player_added": "Lions D/ST",
+          "player_dropped": "Panthers D/ST",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-03T20:56:34.490000Z",
+          "team": "TRUNDLE NATION",
+          "owner": "McGowin Jernigan",
+          "player_added": "De'Zhaun Stribling",
+          "player_dropped": "J.J. McCarthy",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-03T20:51:10.055000Z",
+          "team": "TRUNDLE NATION",
+          "owner": "McGowin Jernigan",
+          "player_added": "Cam Ward",
+          "player_dropped": "Bo Nix",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
         {
           "date": "2026-12-03T02:36:51.862000Z",
           "team": "Marietta Money Launderers",
