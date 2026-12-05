@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:18:18.062263Z",
+  "generated_at": "2026-12-05T21:03:47.803372Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -7292,6 +7292,33 @@
         }
       ],
       "waiver_adds": [
+        {
+          "date": "2026-12-05T20:31:09.752000Z",
+          "team": "Woodland Powerbottoms",
+          "owner": "Thomas Goodroe",
+          "player_added": "Packers D/ST",
+          "player_dropped": null,
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-05T09:12:57.316000Z",
+          "team": "TRUNDLE NATION",
+          "owner": "McGowin Jernigan",
+          "player_added": "J.J. McCarthy",
+          "player_dropped": null,
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-05T01:09:17.881000Z",
+          "team": "Ocala Bankers",
+          "owner": "Ryan Miller",
+          "player_added": "Devin Singletary",
+          "player_dropped": "Browns D/ST",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
         {
           "date": "2026-12-04T01:04:52.871000Z",
           "team": "South-of-America Scallywags",

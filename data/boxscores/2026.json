@@ -15228,6 +15228,13 @@
               "slot": "IR",
               "pro_team": "SF",
               "points": 0
+            },
+            {
+              "name": "J.J. McCarthy",
+              "position": "QB",
+              "slot": "BE",
+              "pro_team": "NYG",
+              "points": 0
             }
           ]
         },
@@ -15249,14 +15256,14 @@
             {
               "name": "Malik Nabers",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "NYG",
               "points": 0
             },
             {
               "name": "DeVonta Smith",
               "position": "WR",
-              "slot": "RB/WR/TE",
+              "slot": "WR",
               "pro_team": "PHI",
               "points": 0
             },
@@ -15277,7 +15284,7 @@
             {
               "name": "Parker Washington",
               "position": "WR",
-              "slot": "BE",
+              "slot": "IR",
               "pro_team": "JAX",
               "points": 0
             },
@@ -15305,7 +15312,7 @@
             {
               "name": "Jordyn Tyson",
               "position": "WR",
-              "slot": "BE",
+              "slot": "RB/WR/TE",
               "pro_team": "NO",
               "points": 0
             },
@@ -15349,6 +15356,13 @@
               "position": "QB",
               "slot": "QB",
               "pro_team": "SEA",
+              "points": 0
+            },
+            {
+              "name": "Packers D/ST",
+              "position": "D/ST",
+              "slot": "D/ST",
+              "pro_team": "GB",
               "points": 0
             }
           ]
@@ -15896,7 +15910,7 @@
             {
               "name": "Deebo Samuel Sr.",
               "position": "WR",
-              "slot": "RB/WR/TE",
+              "slot": "BE",
               "pro_team": "SF",
               "points": 0
             },
@@ -15910,7 +15924,7 @@
             {
               "name": "Jalen Coker",
               "position": "WR",
-              "slot": "BE",
+              "slot": "RB/WR/TE",
               "pro_team": "CAR",
               "points": 0
             },
@@ -15964,10 +15978,10 @@
               "points": 0
             },
             {
-              "name": "Browns D/ST",
-              "position": "D/ST",
+              "name": "Devin Singletary",
+              "position": "RB",
               "slot": "BE",
-              "pro_team": "CLE",
+              "pro_team": "NYG",
               "points": 0
             }
           ]
