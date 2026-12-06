@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:03:47.803372Z",
+  "generated_at": "2026-12-06T21:01:57.122211Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -6739,6 +6739,52 @@
       ],
       "trades": [
         {
+          "date": "2026-12-06T15:13:59.960000Z",
+          "teams_involved": [
+            "South-of-America Scallywags",
+            "Woodland Powerbottoms"
+          ],
+          "team_owners": {
+            "South-of-America Scallywags": "Matthew Hitpas",
+            "Woodland Powerbottoms": "Thomas Goodroe"
+          },
+          "items": [
+            {
+              "player": "Tee Higgins",
+              "from_team": "South-of-America Scallywags",
+              "to_team": "Woodland Powerbottoms",
+              "points_since_trade": 0.0,
+              "games_since_trade": 1,
+              "ppg_since_trade": 0.0
+            },
+            {
+              "player": "Luther Burden III",
+              "from_team": "Woodland Powerbottoms",
+              "to_team": "South-of-America Scallywags",
+              "points_since_trade": 8.5,
+              "games_since_trade": 1,
+              "ppg_since_trade": 8.5
+            },
+            {
+              "player": "Chris Rodriguez Jr.",
+              "from_team": "Woodland Powerbottoms",
+              "to_team": "South-of-America Scallywags",
+              "points_since_trade": 3.2,
+              "games_since_trade": 1,
+              "ppg_since_trade": 3.2
+            }
+          ],
+          "verdict": {
+            "side_totals": {
+              "Woodland Powerbottoms": 0.0,
+              "South-of-America Scallywags": 11.7
+            },
+            "leader_team": "South-of-America Scallywags",
+            "margin": 11.7
+          },
+          "records_since_trade": {}
+        },
+        {
           "date": "2026-12-04T01:03:32.869000Z",
           "teams_involved": [
             "Marietta Money Launderers",
@@ -6753,20 +6799,27 @@
               "player": "Kyle Monangai",
               "from_team": "Marietta Money Launderers",
               "to_team": "South-of-America Scallywags",
-              "points_since_trade": 0.0,
-              "games_since_trade": 0,
-              "ppg_since_trade": null
+              "points_since_trade": 6.6,
+              "games_since_trade": 1,
+              "ppg_since_trade": 6.6
             },
             {
               "player": "Denzel Boston",
               "from_team": "South-of-America Scallywags",
               "to_team": "Marietta Money Launderers",
-              "points_since_trade": 0.0,
-              "games_since_trade": 0,
-              "ppg_since_trade": null
+              "points_since_trade": 2.9,
+              "games_since_trade": 1,
+              "ppg_since_trade": 2.9
             }
           ],
-          "verdict": null,
+          "verdict": {
+            "side_totals": {
+              "South-of-America Scallywags": 6.6,
+              "Marietta Money Launderers": 2.9
+            },
+            "leader_team": "South-of-America Scallywags",
+            "margin": 3.7
+          },
           "records_since_trade": {}
         },
         {
@@ -6784,26 +6837,26 @@
               "player": "Amon-Ra St. Brown",
               "from_team": "TRUNDLE NATION",
               "to_team": "O'Malleys Alley Cats",
-              "points_since_trade": 65.1,
-              "games_since_trade": 3,
-              "ppg_since_trade": 21.7
+              "points_since_trade": 77.2,
+              "games_since_trade": 4,
+              "ppg_since_trade": 19.3
             },
             {
               "player": "Jahmyr Gibbs",
               "from_team": "O'Malleys Alley Cats",
               "to_team": "TRUNDLE NATION",
-              "points_since_trade": 124.2,
-              "games_since_trade": 3,
-              "ppg_since_trade": 41.4
+              "points_since_trade": 147.7,
+              "games_since_trade": 4,
+              "ppg_since_trade": 36.92
             }
           ],
           "verdict": {
             "side_totals": {
-              "O'Malleys Alley Cats": 65.1,
-              "TRUNDLE NATION": 124.2
+              "O'Malleys Alley Cats": 77.2,
+              "TRUNDLE NATION": 147.7
             },
             "leader_team": "TRUNDLE NATION",
-            "margin": 59.1
+            "margin": 70.5
           },
           "records_since_trade": {
             "TRUNDLE NATION": {
@@ -6833,17 +6886,17 @@
               "player": "Carnell Tate",
               "from_team": "South-of-America Scallywags",
               "to_team": "Woodland Powerbottoms",
-              "points_since_trade": 38.9,
-              "games_since_trade": 3,
-              "ppg_since_trade": 12.97
+              "points_since_trade": 72.6,
+              "games_since_trade": 4,
+              "ppg_since_trade": 18.15
             },
             {
               "player": "Antonio Williams",
               "from_team": "Woodland Powerbottoms",
               "to_team": "South-of-America Scallywags",
               "points_since_trade": 41.6,
-              "games_since_trade": 3,
-              "ppg_since_trade": 13.87
+              "games_since_trade": 4,
+              "ppg_since_trade": 10.4
             },
             {
               "player": "Seth McGowan",
@@ -6856,11 +6909,11 @@
           ],
           "verdict": {
             "side_totals": {
-              "Woodland Powerbottoms": 38.9,
+              "Woodland Powerbottoms": 72.6,
               "South-of-America Scallywags": 57.1
             },
-            "leader_team": "South-of-America Scallywags",
-            "margin": 18.2
+            "leader_team": "Woodland Powerbottoms",
+            "margin": 15.5
           },
           "records_since_trade": {
             "South-of-America Scallywags": {
@@ -6898,26 +6951,26 @@
               "player": "Tony Pollard",
               "from_team": "Glendale Guinea Pigs",
               "to_team": "O'Malleys Alley Cats",
-              "points_since_trade": 80.8,
-              "games_since_trade": 4,
-              "ppg_since_trade": 20.2
+              "points_since_trade": 93.5,
+              "games_since_trade": 5,
+              "ppg_since_trade": 18.7
             },
             {
               "player": "Devaughn Vele",
               "from_team": "Glendale Guinea Pigs",
               "to_team": "O'Malleys Alley Cats",
-              "points_since_trade": 33.4,
-              "games_since_trade": 4,
-              "ppg_since_trade": 8.35
+              "points_since_trade": 45.4,
+              "games_since_trade": 5,
+              "ppg_since_trade": 9.08
             }
           ],
           "verdict": {
             "side_totals": {
               "Glendale Guinea Pigs": 46.2,
-              "O'Malleys Alley Cats": 114.2
+              "O'Malleys Alley Cats": 138.9
             },
             "leader_team": "O'Malleys Alley Cats",
-            "margin": 68.0
+            "margin": 92.7
           },
           "records_since_trade": {
             "O'Malleys Alley Cats": {
@@ -6947,9 +7000,9 @@
               "player": "KC Concepcion",
               "from_team": "Woodland Powerbottoms",
               "to_team": "Ocala Bankers",
-              "points_since_trade": 50.5,
-              "games_since_trade": 4,
-              "ppg_since_trade": 12.62
+              "points_since_trade": 69.9,
+              "games_since_trade": 5,
+              "ppg_since_trade": 13.98
             },
             {
               "player": "James Cook III",
@@ -6963,18 +7016,18 @@
               "player": "Bijan Robinson",
               "from_team": "Ocala Bankers",
               "to_team": "Woodland Powerbottoms",
-              "points_since_trade": 80.3,
-              "games_since_trade": 4,
-              "ppg_since_trade": 20.07
+              "points_since_trade": 95.5,
+              "games_since_trade": 5,
+              "ppg_since_trade": 19.1
             }
           ],
           "verdict": {
             "side_totals": {
-              "Ocala Bankers": 148.7,
-              "Woodland Powerbottoms": 80.3
+              "Ocala Bankers": 168.1,
+              "Woodland Powerbottoms": 95.5
             },
             "leader_team": "Ocala Bankers",
-            "margin": 68.4
+            "margin": 72.6
           },
           "records_since_trade": {
             "Woodland Powerbottoms": {
@@ -7004,9 +7057,9 @@
               "player": "Chase Brown",
               "from_team": "South-of-America Scallywags",
               "to_team": "Glendale Guinea Pigs",
-              "points_since_trade": 67.5,
-              "games_since_trade": 5,
-              "ppg_since_trade": 13.5
+              "points_since_trade": 77.8,
+              "games_since_trade": 6,
+              "ppg_since_trade": 12.97
             },
             {
               "player": "Breece Hall",
@@ -7051,11 +7104,11 @@
           ],
           "verdict": {
             "side_totals": {
-              "Glendale Guinea Pigs": 227.1,
+              "Glendale Guinea Pigs": 237.4,
               "South-of-America Scallywags": 61.6
             },
             "leader_team": "Glendale Guinea Pigs",
-            "margin": 165.5
+            "margin": 175.8
           },
           "records_since_trade": {
             "South-of-America Scallywags": {
@@ -7094,8 +7147,8 @@
               "from_team": "TRUNDLE NATION",
               "to_team": "Ocala Bankers",
               "points_since_trade": 5.1,
-              "games_since_trade": 5,
-              "ppg_since_trade": 1.02
+              "games_since_trade": 6,
+              "ppg_since_trade": 0.85
             }
           ],
           "verdict": {
@@ -7135,8 +7188,8 @@
               "from_team": "O'Malleys Alley Cats",
               "to_team": "TRUNDLE NATION",
               "points_since_trade": 82.62,
-              "games_since_trade": 6,
-              "ppg_since_trade": 13.77
+              "games_since_trade": 7,
+              "ppg_since_trade": 11.8
             },
             {
               "player": "Braelon Allen",
@@ -7256,26 +7309,26 @@
               "player": "KC Concepcion",
               "from_team": "O'Malleys Alley Cats",
               "to_team": "Ocala Bankers",
-              "points_since_trade": 98.4,
-              "games_since_trade": 9,
-              "ppg_since_trade": 10.93
+              "points_since_trade": 117.8,
+              "games_since_trade": 10,
+              "ppg_since_trade": 11.78
             },
             {
               "player": "Matthew Golden",
               "from_team": "Ocala Bankers",
               "to_team": "O'Malleys Alley Cats",
-              "points_since_trade": 159.5,
-              "games_since_trade": 9,
-              "ppg_since_trade": 17.72
+              "points_since_trade": 186.1,
+              "games_since_trade": 10,
+              "ppg_since_trade": 18.61
             }
           ],
           "verdict": {
             "side_totals": {
-              "Ocala Bankers": 144.9,
-              "O'Malleys Alley Cats": 159.5
+              "Ocala Bankers": 164.3,
+              "O'Malleys Alley Cats": 186.1
             },
             "leader_team": "O'Malleys Alley Cats",
-            "margin": 14.6
+            "margin": 21.8
           },
           "records_since_trade": {
             "O'Malleys Alley Cats": {
@@ -7292,6 +7345,87 @@
         }
       ],
       "waiver_adds": [
+        {
+          "date": "2026-12-06T15:15:03.392000Z",
+          "team": "Woodland Powerbottoms",
+          "owner": "Thomas Goodroe",
+          "player_added": "Ameer Abdullah",
+          "player_dropped": null,
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-06T04:29:04.198000Z",
+          "team": "Marietta Money Launderers",
+          "owner": "Austin Solomom",
+          "player_added": "Elic Ayomanor",
+          "player_dropped": "Pat Bryant",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-06T04:28:25.684000Z",
+          "team": "Marietta Money Launderers",
+          "owner": "Austin Solomom",
+          "player_added": "Tre' Harris",
+          "player_dropped": "Jerry Jeudy",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-06T04:26:38.609000Z",
+          "team": "Marietta Money Launderers",
+          "owner": "Austin Solomom",
+          "player_added": "Sam Roush",
+          "player_dropped": null,
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-06T04:25:45.689000Z",
+          "team": "Marietta Money Launderers",
+          "owner": "Austin Solomom",
+          "player_added": null,
+          "player_dropped": "Mike Gesicki",
+          "type": "Drop",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-06T04:23:34.537000Z",
+          "team": "Marietta Money Launderers",
+          "owner": "Austin Solomom",
+          "player_added": "Jerry Jeudy",
+          "player_dropped": null,
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-06T04:23:30.188000Z",
+          "team": "Marietta Money Launderers",
+          "owner": "Austin Solomom",
+          "player_added": null,
+          "player_dropped": "Chimere Dike",
+          "type": "Drop",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-06T04:22:28.541000Z",
+          "team": "South-of-America Scallywags",
+          "owner": "Matthew Hitpas",
+          "player_added": "AJ Barner",
+          "player_dropped": "Xavier Hutchinson",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-06T02:19:00.401000Z",
+          "team": "Ocala Bankers",
+          "owner": "Ryan Miller",
+          "player_added": "Bills D/ST",
+          "player_dropped": null,
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
         {
           "date": "2026-12-05T20:31:09.752000Z",
           "team": "Woodland Powerbottoms",
