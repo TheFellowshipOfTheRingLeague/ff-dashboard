@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:01:57.122211Z",
+  "generated_at": "2026-12-08T02:43:40.537281Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -6799,9 +6799,9 @@
               "player": "Kyle Monangai",
               "from_team": "Marietta Money Launderers",
               "to_team": "South-of-America Scallywags",
-              "points_since_trade": 6.6,
+              "points_since_trade": 7.8,
               "games_since_trade": 1,
-              "ppg_since_trade": 6.6
+              "ppg_since_trade": 7.8
             },
             {
               "player": "Denzel Boston",
@@ -6814,11 +6814,11 @@
           ],
           "verdict": {
             "side_totals": {
-              "South-of-America Scallywags": 6.6,
+              "South-of-America Scallywags": 7.8,
               "Marietta Money Launderers": 2.9
             },
             "leader_team": "South-of-America Scallywags",
-            "margin": 3.7
+            "margin": 4.9
           },
           "records_since_trade": {}
         },
@@ -7008,9 +7008,9 @@
               "player": "James Cook III",
               "from_team": "Woodland Powerbottoms",
               "to_team": "Ocala Bankers",
-              "points_since_trade": 98.2,
-              "games_since_trade": 5,
-              "ppg_since_trade": 19.64
+              "points_since_trade": 112.5,
+              "games_since_trade": 6,
+              "ppg_since_trade": 18.75
             },
             {
               "player": "Bijan Robinson",
@@ -7023,11 +7023,11 @@
           ],
           "verdict": {
             "side_totals": {
-              "Ocala Bankers": 168.1,
+              "Ocala Bankers": 182.4,
               "Woodland Powerbottoms": 95.5
             },
             "leader_team": "Ocala Bankers",
-            "margin": 72.6
+            "margin": 86.9
           },
           "records_since_trade": {
             "Woodland Powerbottoms": {
@@ -7073,9 +7073,9 @@
               "player": "C.J. Stroud",
               "from_team": "South-of-America Scallywags",
               "to_team": "Glendale Guinea Pigs",
-              "points_since_trade": 133.8,
-              "games_since_trade": 4,
-              "ppg_since_trade": 33.45
+              "points_since_trade": 147.62,
+              "games_since_trade": 5,
+              "ppg_since_trade": 29.52
             },
             {
               "player": "Aaron Rodgers",
@@ -7097,18 +7097,18 @@
               "player": "Germie Bernard",
               "from_team": "South-of-America Scallywags",
               "to_team": "Glendale Guinea Pigs",
-              "points_since_trade": 25.8,
-              "games_since_trade": 4,
-              "ppg_since_trade": 6.45
+              "points_since_trade": 27.1,
+              "games_since_trade": 5,
+              "ppg_since_trade": 5.42
             }
           ],
           "verdict": {
             "side_totals": {
-              "Glendale Guinea Pigs": 237.4,
+              "Glendale Guinea Pigs": 252.52,
               "South-of-America Scallywags": 61.6
             },
             "leader_team": "Glendale Guinea Pigs",
-            "margin": 175.8
+            "margin": 190.92
           },
           "records_since_trade": {
             "South-of-America Scallywags": {
@@ -7139,8 +7139,8 @@
               "from_team": "Ocala Bankers",
               "to_team": "TRUNDLE NATION",
               "points_since_trade": 11.8,
-              "games_since_trade": 5,
-              "ppg_since_trade": 2.36
+              "games_since_trade": 6,
+              "ppg_since_trade": 1.97
             },
             {
               "player": "Roschon Johnson",
@@ -7203,18 +7203,18 @@
               "player": "DK Metcalf",
               "from_team": "O'Malleys Alley Cats",
               "to_team": "TRUNDLE NATION",
-              "points_since_trade": 58.5,
-              "games_since_trade": 6,
-              "ppg_since_trade": 9.75
+              "points_since_trade": 68.4,
+              "games_since_trade": 7,
+              "ppg_since_trade": 9.77
             }
           ],
           "verdict": {
             "side_totals": {
-              "TRUNDLE NATION": 141.12,
+              "TRUNDLE NATION": 151.02,
               "O'Malleys Alley Cats": 85.9
             },
             "leader_team": "TRUNDLE NATION",
-            "margin": 55.22
+            "margin": 65.12
           },
           "records_since_trade": {
             "O'Malleys Alley Cats": {
@@ -7244,9 +7244,9 @@
               "player": "Bryce Young",
               "from_team": "Woodland Powerbottoms",
               "to_team": "O'Malleys Alley Cats",
-              "points_since_trade": 125.18,
-              "games_since_trade": 7,
-              "ppg_since_trade": 17.88
+              "points_since_trade": 149.38,
+              "games_since_trade": 8,
+              "ppg_since_trade": 18.67
             },
             {
               "player": "Lamar Jackson",
@@ -7267,11 +7267,11 @@
           ],
           "verdict": {
             "side_totals": {
-              "O'Malleys Alley Cats": 199.48,
+              "O'Malleys Alley Cats": 223.68,
               "Woodland Powerbottoms": 0.0
             },
             "leader_team": "O'Malleys Alley Cats",
-            "margin": 199.48
+            "margin": 223.68
           },
           "records_since_trade": {
             "Woodland Powerbottoms": {
@@ -7301,9 +7301,9 @@
               "player": "Romeo Doubs",
               "from_team": "O'Malleys Alley Cats",
               "to_team": "Ocala Bankers",
-              "points_since_trade": 46.5,
-              "games_since_trade": 9,
-              "ppg_since_trade": 5.17
+              "points_since_trade": 50.4,
+              "games_since_trade": 10,
+              "ppg_since_trade": 5.04
             },
             {
               "player": "KC Concepcion",
@@ -7324,11 +7324,11 @@
           ],
           "verdict": {
             "side_totals": {
-              "Ocala Bankers": 164.3,
+              "Ocala Bankers": 168.2,
               "O'Malleys Alley Cats": 186.1
             },
             "leader_team": "O'Malleys Alley Cats",
-            "margin": 21.8
+            "margin": 17.9
           },
           "records_since_trade": {
             "O'Malleys Alley Cats": {
