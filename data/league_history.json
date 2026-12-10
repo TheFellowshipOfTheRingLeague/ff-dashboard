@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:53:16.431327Z",
+  "generated_at": "2026-12-10T03:51:33.329599Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -7367,6 +7367,105 @@
         }
       ],
       "waiver_adds": [
+        {
+          "date": "2026-12-10T00:20:42.694000Z",
+          "team": "The Laestrygonian Giants",
+          "owner": "Carly Schnable",
+          "player_added": "Keaton Mitchell",
+          "player_dropped": "Austin Ekeler",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-10T00:19:58.456000Z",
+          "team": "The Laestrygonian Giants",
+          "owner": "Carly Schnable",
+          "player_added": "Pat Bryant",
+          "player_dropped": "Jalen Nailor",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-10T00:19:09.372000Z",
+          "team": "The Laestrygonian Giants",
+          "owner": "Carly Schnable",
+          "player_added": "Jaguars D/ST",
+          "player_dropped": "Buccaneers D/ST",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-09T23:07:51.514000Z",
+          "team": "Glendale Guinea Pigs",
+          "owner": "Jake Turner",
+          "player_added": null,
+          "player_dropped": "Germie Bernard",
+          "type": "Drop",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-09T16:58:02.555000Z",
+          "team": "Woodland Powerbottoms",
+          "owner": "Thomas Goodroe",
+          "player_added": "J.K. Dobbins",
+          "player_dropped": "Ameer Abdullah",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-09T16:23:34.598000Z",
+          "team": "Marietta Money Launderers",
+          "owner": "Austin Solomom",
+          "player_added": "Cade Otton",
+          "player_dropped": "Sam Roush",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-09T12:43:03.012000Z",
+          "team": "Marietta Money Launderers",
+          "owner": "Austin Solomom",
+          "player_added": "Browns D/ST",
+          "player_dropped": "Bengals D/ST",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-09T08:53:31.379000Z",
+          "team": "Woodland Powerbottoms",
+          "owner": "Thomas Goodroe",
+          "player_added": "Chiefs D/ST",
+          "player_dropped": "Packers D/ST",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-09T08:53:31.379000Z",
+          "team": "TRUNDLE NATION",
+          "owner": "McGowin Jernigan",
+          "player_added": "Bears D/ST",
+          "player_dropped": "Eagles D/ST",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-09T08:53:31.379000Z",
+          "team": "Woodland Powerbottoms",
+          "owner": "Thomas Goodroe",
+          "player_added": "Anthony Richardson Sr.",
+          "player_dropped": "Sam Darnold",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-09T08:53:31.379000Z",
+          "team": "Louisiana Nole Jackets",
+          "owner": "Thomas Silas",
+          "player_added": "Bo Nix",
+          "player_dropped": "Tyler Shough",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
         {
           "date": "2026-12-06T15:15:03.392000Z",
           "team": "Woodland Powerbottoms",
