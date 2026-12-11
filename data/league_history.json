@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:51:33.329599Z",
+  "generated_at": "2026-12-11T06:18:21.558673Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -7323,9 +7323,9 @@
               "player": "Romeo Doubs",
               "from_team": "O'Malleys Alley Cats",
               "to_team": "Ocala Bankers",
-              "points_since_trade": 50.4,
-              "games_since_trade": 10,
-              "ppg_since_trade": 5.04
+              "points_since_trade": 59.8,
+              "games_since_trade": 11,
+              "ppg_since_trade": 5.44
             },
             {
               "player": "KC Concepcion",
@@ -7346,11 +7346,11 @@
           ],
           "verdict": {
             "side_totals": {
-              "Ocala Bankers": 168.2,
+              "Ocala Bankers": 177.6,
               "O'Malleys Alley Cats": 186.1
             },
             "leader_team": "O'Malleys Alley Cats",
-            "margin": 17.9
+            "margin": 8.5
           },
           "records_since_trade": {
             "O'Malleys Alley Cats": {
@@ -7367,6 +7367,60 @@
         }
       ],
       "waiver_adds": [
+        {
+          "date": "2026-12-11T00:08:12.143000Z",
+          "team": "South-of-America Scallywags",
+          "owner": "Matthew Hitpas",
+          "player_added": "Raiders D/ST",
+          "player_dropped": "49ers D/ST",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-11T00:08:01.298000Z",
+          "team": "South-of-America Scallywags",
+          "owner": "Matthew Hitpas",
+          "player_added": null,
+          "player_dropped": "Samaje Perine",
+          "type": "Drop",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-11T00:07:03.065000Z",
+          "team": "Pepperdine Pangolins",
+          "owner": "Jasper Bowles",
+          "player_added": "Marvin Harrison Jr.",
+          "player_dropped": "Mack Hollins",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-11T00:06:46.822000Z",
+          "team": "Pepperdine Pangolins",
+          "owner": "Jasper Bowles",
+          "player_added": "Shedeur Sanders",
+          "player_dropped": "Ryan Flournoy",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-10T15:16:38.807000Z",
+          "team": "Ocala Bankers",
+          "owner": "Ryan Miller",
+          "player_added": "Romeo Doubs",
+          "player_dropped": "Courtland Sutton",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-10T15:15:28.464000Z",
+          "team": "Ocala Bankers",
+          "owner": "Ryan Miller",
+          "player_added": "Sione Vaki",
+          "player_dropped": "Devin Singletary",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
         {
           "date": "2026-12-10T00:20:42.694000Z",
           "team": "The Laestrygonian Giants",
