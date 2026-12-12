@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:18:21.558673Z",
+  "generated_at": "2026-12-12T06:17:25.443548Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -7367,6 +7367,42 @@
         }
       ],
       "waiver_adds": [
+        {
+          "date": "2026-12-11T21:26:07.083000Z",
+          "team": "O'Malleys Alley Cats",
+          "owner": "Jake Brown",
+          "player_added": "Panthers D/ST",
+          "player_dropped": "Lions D/ST",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-11T15:13:25.010000Z",
+          "team": "Marietta Money Launderers",
+          "owner": "Austin Solomom",
+          "player_added": "Mike Washington Jr.",
+          "player_dropped": null,
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-11T15:11:23.118000Z",
+          "team": "Marietta Money Launderers",
+          "owner": "Austin Solomom",
+          "player_added": null,
+          "player_dropped": "David Montgomery",
+          "type": "Drop",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-11T08:54:09.954000Z",
+          "team": "Woodland Powerbottoms",
+          "owner": "Thomas Goodroe",
+          "player_added": "Buccaneers D/ST",
+          "player_dropped": "Chiefs D/ST",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
         {
           "date": "2026-12-11T00:08:12.143000Z",
           "team": "South-of-America Scallywags",

@@ -16996,17 +16996,17 @@
               "points": 0
             },
             {
-              "name": "Chiefs D/ST",
-              "position": "D/ST",
-              "slot": "BE",
-              "pro_team": "KC",
-              "points": 0
-            },
-            {
               "name": "J.K. Dobbins",
               "position": "RB",
               "slot": "BE",
               "pro_team": "JAX",
+              "points": 0
+            },
+            {
+              "name": "Buccaneers D/ST",
+              "position": "D/ST",
+              "slot": "D/ST",
+              "pro_team": "TB",
               "points": 0
             }
           ]
@@ -17166,13 +17166,6 @@
               "points": 0
             },
             {
-              "name": "David Montgomery",
-              "position": "RB",
-              "slot": "BE",
-              "pro_team": "HOU",
-              "points": 0
-            },
-            {
               "name": "Christian Watson",
               "position": "WR",
               "slot": "WR",
@@ -17247,6 +17240,13 @@
               "position": "TE",
               "slot": "TE",
               "pro_team": "TB",
+              "points": 0
+            },
+            {
+              "name": "Mike Washington Jr.",
+              "position": "RB",
+              "slot": "BE",
+              "pro_team": "LV",
               "points": 0
             }
           ]
@@ -17408,7 +17408,7 @@
             {
               "name": "Brenton Strange",
               "position": "TE",
-              "slot": "BE",
+              "slot": "TE",
               "pro_team": "JAX",
               "points": 0
             },
@@ -17422,7 +17422,7 @@
             {
               "name": "Darren Waller",
               "position": "TE",
-              "slot": "TE",
+              "slot": "BE",
               "pro_team": "CAR",
               "points": 0
             },
@@ -17490,10 +17490,10 @@
               "points": 0
             },
             {
-              "name": "Lions D/ST",
+              "name": "Panthers D/ST",
               "position": "D/ST",
               "slot": "D/ST",
-              "pro_team": "DET",
+              "pro_team": "CAR",
               "points": 0
             }
           ]
