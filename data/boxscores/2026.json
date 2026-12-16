@@ -17766,21 +17766,21 @@
             {
               "name": "Malik Nabers",
               "position": "WR",
-              "slot": "RB/WR/TE",
+              "slot": "WR",
               "pro_team": "NYG",
               "points": 0
             },
             {
               "name": "DeVonta Smith",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "PHI",
               "points": 0
             },
             {
               "name": "Bhayshul Tuten",
               "position": "RB",
-              "slot": "BE",
+              "slot": "RB/WR/TE",
               "pro_team": "JAX",
               "points": 0
             },
@@ -18274,7 +18274,7 @@
             {
               "name": "Omarion Hampton",
               "position": "RB",
-              "slot": "RB",
+              "slot": "RB/WR/TE",
               "pro_team": "LAC",
               "points": 0
             },
@@ -18302,7 +18302,7 @@
             {
               "name": "Patrick Mahomes",
               "position": "QB",
-              "slot": "BE",
+              "slot": "QB",
               "pro_team": "KC",
               "points": 0
             },
@@ -18337,21 +18337,21 @@
             {
               "name": "C.J. Stroud",
               "position": "QB",
-              "slot": "QB",
+              "slot": "BE",
               "pro_team": "HOU",
               "points": 0
             },
             {
               "name": "Chase Brown",
               "position": "RB",
-              "slot": "BE",
+              "slot": "RB",
               "pro_team": "CIN",
               "points": 0
             },
             {
               "name": "Caleb Douglas",
               "position": "WR",
-              "slot": "RB/WR/TE",
+              "slot": "BE",
               "pro_team": "MIA",
               "points": 0
             },
@@ -18403,7 +18403,7 @@
             {
               "name": "D'Andre Swift",
               "position": "RB",
-              "slot": "BE",
+              "slot": "RB",
               "pro_team": "CHI",
               "points": 0
             },
@@ -18494,7 +18494,7 @@
             {
               "name": "Sione Vaki",
               "position": "RB",
-              "slot": "RB",
+              "slot": "BE",
               "pro_team": "DET",
               "points": 0
             },
