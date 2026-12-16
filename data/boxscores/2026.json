@@ -17600,13 +17600,6 @@
               "points": 0
             },
             {
-              "name": "Browns D/ST",
-              "position": "D/ST",
-              "slot": "D/ST",
-              "pro_team": "CLE",
-              "points": 0
-            },
-            {
               "name": "Cade Otton",
               "position": "TE",
               "slot": "TE",
@@ -17618,6 +17611,13 @@
               "position": "RB",
               "slot": "BE",
               "pro_team": "LV",
+              "points": 0
+            },
+            {
+              "name": "Saints D/ST",
+              "position": "D/ST",
+              "slot": "D/ST",
+              "pro_team": "NO",
               "points": 0
             }
           ]
@@ -17648,7 +17648,7 @@
             {
               "name": "George Pickens",
               "position": "WR",
-              "slot": "BE",
+              "slot": "WR",
               "pro_team": "DAL",
               "points": 0
             },
@@ -17730,16 +17730,9 @@
               "points": 0
             },
             {
-              "name": "Jaguars D/ST",
-              "position": "D/ST",
-              "slot": "D/ST",
-              "pro_team": "JAX",
-              "points": 0
-            },
-            {
               "name": "Pat Bryant",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "DEN",
               "points": 0
             },
@@ -17748,6 +17741,13 @@
               "position": "RB",
               "slot": "BE",
               "pro_team": "LAC",
+              "points": 0
+            },
+            {
+              "name": "Chiefs D/ST",
+              "position": "D/ST",
+              "slot": "D/ST",
+              "pro_team": "KC",
               "points": 0
             }
           ]
@@ -17766,7 +17766,7 @@
             {
               "name": "Malik Nabers",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "NYG",
               "points": 0
             },
@@ -17780,21 +17780,21 @@
             {
               "name": "Bhayshul Tuten",
               "position": "RB",
-              "slot": "RB/WR/TE",
+              "slot": "BE",
               "pro_team": "JAX",
               "points": 0
             },
             {
               "name": "Parker Washington",
               "position": "WR",
-              "slot": "IR",
+              "slot": "WR",
               "pro_team": "JAX",
               "points": 0
             },
             {
               "name": "Tucker Kraft",
               "position": "TE",
-              "slot": "BE",
+              "slot": "IR",
               "pro_team": "GB",
               "points": 0
             },
@@ -17862,16 +17862,16 @@
               "points": 0
             },
             {
-              "name": "J.K. Dobbins",
-              "position": "RB",
-              "slot": "BE",
-              "pro_team": "JAX",
-              "points": 0
-            },
-            {
               "name": "Buccaneers D/ST",
               "position": "D/ST",
               "slot": "D/ST",
+              "pro_team": "TB",
+              "points": 0
+            },
+            {
+              "name": "Sean Tucker",
+              "position": "RB",
+              "slot": "RB/WR/TE",
               "pro_team": "TB",
               "points": 0
             }
@@ -18424,7 +18424,7 @@
             {
               "name": "Deebo Samuel Sr.",
               "position": "WR",
-              "slot": "BE",
+              "slot": "WR",
               "pro_team": "SF",
               "points": 0
             },
@@ -18438,14 +18438,14 @@
             {
               "name": "Jalen Coker",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "CAR",
               "points": 0
             },
             {
               "name": "Khalil Shakir",
               "position": "WR",
-              "slot": "BE",
+              "slot": "RB/WR/TE",
               "pro_team": "BUF",
               "points": 0
             },
@@ -18480,7 +18480,7 @@
             {
               "name": "Dylan Sampson",
               "position": "RB",
-              "slot": "RB/WR/TE",
+              "slot": "BE",
               "pro_team": "CLE",
               "points": 0
             },
@@ -18528,7 +18528,7 @@
             {
               "name": "Drake Maye",
               "position": "QB",
-              "slot": "BE",
+              "slot": "IR",
               "pro_team": "NE",
               "points": 0
             },
@@ -18542,14 +18542,14 @@
             {
               "name": "RJ Harvey",
               "position": "RB",
-              "slot": "BE",
+              "slot": "RB/WR/TE",
               "pro_team": "DEN",
               "points": 0
             },
             {
               "name": "Kirk Cousins",
               "position": "QB",
-              "slot": "QB",
+              "slot": "BE",
               "pro_team": "MIN",
               "points": 0
             },
@@ -18591,7 +18591,7 @@
             {
               "name": "Kyle Monangai",
               "position": "RB",
-              "slot": "RB/WR/TE",
+              "slot": "BE",
               "pro_team": "CHI",
               "points": 0
             },
@@ -18617,10 +18617,17 @@
               "points": 0
             },
             {
-              "name": "Raiders D/ST",
+              "name": "49ers D/ST",
               "position": "D/ST",
               "slot": "D/ST",
-              "pro_team": "LV",
+              "pro_team": "SF",
+              "points": 0
+            },
+            {
+              "name": "Baker Mayfield",
+              "position": "QB",
+              "slot": "QB",
+              "pro_team": "TB",
               "points": 0
             }
           ]

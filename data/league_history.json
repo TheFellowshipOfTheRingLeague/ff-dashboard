@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:14:55.404700Z",
+  "generated_at": "2026-12-16T21:30:13.598724Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -7375,6 +7375,69 @@
         }
       ],
       "waiver_adds": [
+        {
+          "date": "2026-12-16T20:30:25.791000Z",
+          "team": "Marietta Money Launderers",
+          "owner": "Austin Solomom",
+          "player_added": "Saints D/ST",
+          "player_dropped": "Browns D/ST",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-16T18:36:43.719000Z",
+          "team": "The Laestrygonian Giants",
+          "owner": "Carly Schnable",
+          "player_added": "Chiefs D/ST",
+          "player_dropped": "Jaguars D/ST",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-16T17:36:41.852000Z",
+          "team": "South-of-America Scallywags",
+          "owner": "Matthew Hitpas",
+          "player_added": "Baker Mayfield",
+          "player_dropped": null,
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-16T17:36:33.283000Z",
+          "team": "South-of-America Scallywags",
+          "owner": "Matthew Hitpas",
+          "player_added": null,
+          "player_dropped": "Raiders D/ST",
+          "type": "Drop",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-16T17:36:26Z",
+          "team": "South-of-America Scallywags",
+          "owner": "Matthew Hitpas",
+          "player_added": "49ers D/ST",
+          "player_dropped": null,
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-16T12:28:07.900000Z",
+          "team": "Woodland Powerbottoms",
+          "owner": "Thomas Goodroe",
+          "player_added": "Sean Tucker",
+          "player_dropped": "J.K. Dobbins",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-16T08:52:30.713000Z",
+          "team": "Ocala Bankers",
+          "owner": "Ryan Miller",
+          "player_added": "Isiah Pacheco",
+          "player_dropped": "Rico Dowdle",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
         {
           "date": "2026-12-13T05:14:11.567000Z",
           "team": "TRUNDLE NATION",
