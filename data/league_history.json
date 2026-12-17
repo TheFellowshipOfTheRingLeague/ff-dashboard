@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:30:13.598724Z",
+  "generated_at": "2026-12-17T18:10:35.489983Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -7375,6 +7375,15 @@
         }
       ],
       "waiver_adds": [
+        {
+          "date": "2026-12-17T03:03:26.021000Z",
+          "team": "Louisiana Nole Jackets",
+          "owner": "Thomas Silas",
+          "player_added": "Samaje Perine",
+          "player_dropped": "Rachaad White",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
         {
           "date": "2026-12-16T20:30:25.791000Z",
           "team": "Marietta Money Launderers",

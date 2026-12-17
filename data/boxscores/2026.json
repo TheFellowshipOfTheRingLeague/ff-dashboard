@@ -18142,7 +18142,7 @@
             {
               "name": "CeeDee Lamb",
               "position": "WR",
-              "slot": "BE",
+              "slot": "WR",
               "pro_team": "DAL",
               "points": 0
             },
@@ -18156,14 +18156,14 @@
             {
               "name": "Trey McBride",
               "position": "TE",
-              "slot": "BE",
+              "slot": "TE",
               "pro_team": "ARI",
               "points": 0
             },
             {
               "name": "Bucky Irving",
               "position": "RB",
-              "slot": "RB",
+              "slot": "BE",
               "pro_team": "TB",
               "points": 0
             },
@@ -18203,16 +18203,9 @@
               "points": 0
             },
             {
-              "name": "Rachaad White",
-              "position": "RB",
-              "slot": "BE",
-              "pro_team": "WSH",
-              "points": 0
-            },
-            {
               "name": "Isaiah Likely",
               "position": "TE",
-              "slot": "TE",
+              "slot": "RB/WR/TE",
               "pro_team": "NYG",
               "points": 0
             },
@@ -18233,7 +18226,7 @@
             {
               "name": "Audric Estime",
               "position": "RB",
-              "slot": "RB/WR/TE",
+              "slot": "BE",
               "pro_team": "NO",
               "points": 0
             },
@@ -18247,7 +18240,7 @@
             {
               "name": "Konata Mumpfield",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "LAR",
               "points": 0
             },
@@ -18256,6 +18249,13 @@
               "position": "QB",
               "slot": "BE",
               "pro_team": "DEN",
+              "points": 0
+            },
+            {
+              "name": "Samaje Perine",
+              "position": "RB",
+              "slot": "RB",
+              "pro_team": "CIN",
               "points": 0
             }
           ]
