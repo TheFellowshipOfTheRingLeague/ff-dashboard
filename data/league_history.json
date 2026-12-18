@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:10:35.489983Z",
+  "generated_at": "2026-12-18T17:57:21.880486Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -7375,6 +7375,60 @@
         }
       ],
       "waiver_adds": [
+        {
+          "date": "2026-12-18T17:08:06.447000Z",
+          "team": "Woodland Powerbottoms",
+          "owner": "Thomas Goodroe",
+          "player_added": "Tommy Tremble",
+          "player_dropped": "Raheim Sanders",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-18T17:06:25.401000Z",
+          "team": "Woodland Powerbottoms",
+          "owner": "Thomas Goodroe",
+          "player_added": "Raheim Sanders",
+          "player_dropped": null,
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-18T02:22:01.604000Z",
+          "team": "O'Malleys Alley Cats",
+          "owner": "Jake Brown",
+          "player_added": "Commanders D/ST",
+          "player_dropped": "Panthers D/ST",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-17T23:58:47.045000Z",
+          "team": "TRUNDLE NATION",
+          "owner": "McGowin Jernigan",
+          "player_added": "Packers D/ST",
+          "player_dropped": "Bears D/ST",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-17T23:06:53.570000Z",
+          "team": "Woodland Powerbottoms",
+          "owner": "Thomas Goodroe",
+          "player_added": null,
+          "player_dropped": "Tucker Kraft",
+          "type": "Drop",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-17T22:31:25.868000Z",
+          "team": "Pepperdine Pangolins",
+          "owner": "Jasper Bowles",
+          "player_added": null,
+          "player_dropped": "Joe Milton III",
+          "type": "Drop",
+          "bid_amount": 0
+        },
         {
           "date": "2026-12-17T03:03:26.021000Z",
           "team": "Louisiana Nole Jackets",
