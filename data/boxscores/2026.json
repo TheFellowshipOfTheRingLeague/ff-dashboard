@@ -17593,13 +17593,6 @@
               "points": 0
             },
             {
-              "name": "Elic Ayomanor",
-              "position": "WR",
-              "slot": "BE",
-              "pro_team": "TEN",
-              "points": 0
-            },
-            {
               "name": "Cade Otton",
               "position": "TE",
               "slot": "TE",
@@ -17618,6 +17611,13 @@
               "position": "D/ST",
               "slot": "D/ST",
               "pro_team": "NO",
+              "points": 0
+            },
+            {
+              "name": "Ted Hurst III",
+              "position": "WR",
+              "slot": "BE",
+              "pro_team": "TB",
               "points": 0
             }
           ]
@@ -17759,7 +17759,7 @@
             {
               "name": "Ashton Jeanty",
               "position": "RB",
-              "slot": "RB",
+              "slot": "RB/WR/TE",
               "pro_team": "LV",
               "points": 0
             },
@@ -17864,7 +17864,7 @@
             {
               "name": "Sean Tucker",
               "position": "RB",
-              "slot": "RB/WR/TE",
+              "slot": "RB",
               "pro_team": "TB",
               "points": 0
             },

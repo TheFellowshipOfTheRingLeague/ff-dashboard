@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:57:21.880486Z",
+  "generated_at": "2026-12-19T17:25:55.233614Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -7375,6 +7375,15 @@
         }
       ],
       "waiver_adds": [
+        {
+          "date": "2026-12-18T21:22:00.773000Z",
+          "team": "Marietta Money Launderers",
+          "owner": "Austin Solomom",
+          "player_added": "Ted Hurst III",
+          "player_dropped": "Elic Ayomanor",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
         {
           "date": "2026-12-18T17:08:06.447000Z",
           "team": "Woodland Powerbottoms",
