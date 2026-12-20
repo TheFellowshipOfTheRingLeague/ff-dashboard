@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:25:55.233614Z",
+  "generated_at": "2026-12-20T17:35:10.293703Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -6769,9 +6769,9 @@
               "player": "Luther Burden III",
               "from_team": "Woodland Powerbottoms",
               "to_team": "South-of-America Scallywags",
-              "points_since_trade": 24.6,
-              "games_since_trade": 2,
-              "ppg_since_trade": 12.3
+              "points_since_trade": 45.8,
+              "games_since_trade": 3,
+              "ppg_since_trade": 15.27
             },
             {
               "player": "Chris Rodriguez Jr.",
@@ -6785,10 +6785,10 @@
           "verdict": {
             "side_totals": {
               "Woodland Powerbottoms": 7.6,
-              "South-of-America Scallywags": 27.8
+              "South-of-America Scallywags": 49.0
             },
             "leader_team": "South-of-America Scallywags",
-            "margin": 20.2
+            "margin": 41.4
           },
           "records_since_trade": {
             "South-of-America Scallywags": {
@@ -6818,9 +6818,9 @@
               "player": "Kyle Monangai",
               "from_team": "Marietta Money Launderers",
               "to_team": "South-of-America Scallywags",
-              "points_since_trade": 24.0,
-              "games_since_trade": 2,
-              "ppg_since_trade": 12.0
+              "points_since_trade": 36.9,
+              "games_since_trade": 3,
+              "ppg_since_trade": 12.3
             },
             {
               "player": "Denzel Boston",
@@ -6833,11 +6833,11 @@
           ],
           "verdict": {
             "side_totals": {
-              "South-of-America Scallywags": 24.0,
+              "South-of-America Scallywags": 36.9,
               "Marietta Money Launderers": 6.1
             },
             "leader_team": "South-of-America Scallywags",
-            "margin": 17.9
+            "margin": 30.8
           },
           "records_since_trade": {
             "Marietta Money Launderers": {
@@ -7038,9 +7038,9 @@
               "player": "James Cook III",
               "from_team": "Woodland Powerbottoms",
               "to_team": "Ocala Bankers",
-              "points_since_trade": 139.2,
-              "games_since_trade": 7,
-              "ppg_since_trade": 19.89
+              "points_since_trade": 151.7,
+              "games_since_trade": 8,
+              "ppg_since_trade": 18.96
             },
             {
               "player": "Bijan Robinson",
@@ -7053,11 +7053,11 @@
           ],
           "verdict": {
             "side_totals": {
-              "Ocala Bankers": 226.0,
+              "Ocala Bankers": 238.5,
               "Woodland Powerbottoms": 109.9
             },
             "leader_team": "Ocala Bankers",
-            "margin": 116.1
+            "margin": 128.6
           },
           "records_since_trade": {
             "Woodland Powerbottoms": {
@@ -7169,16 +7169,16 @@
               "from_team": "Ocala Bankers",
               "to_team": "TRUNDLE NATION",
               "points_since_trade": 11.8,
-              "games_since_trade": 7,
-              "ppg_since_trade": 1.69
+              "games_since_trade": 8,
+              "ppg_since_trade": 1.48
             },
             {
               "player": "Roschon Johnson",
               "from_team": "TRUNDLE NATION",
               "to_team": "Ocala Bankers",
               "points_since_trade": 5.1,
-              "games_since_trade": 7,
-              "ppg_since_trade": 0.73
+              "games_since_trade": 8,
+              "ppg_since_trade": 0.64
             }
           ],
           "verdict": {
