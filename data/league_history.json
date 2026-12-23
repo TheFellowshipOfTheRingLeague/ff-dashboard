@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:46:22.203965Z",
+  "generated_at": "2026-12-23T19:26:07.232949Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -7375,6 +7375,96 @@
         }
       ],
       "waiver_adds": [
+        {
+          "date": "2026-12-23T12:54:28.562000Z",
+          "team": "Ocala Bankers",
+          "owner": "Ryan Miller",
+          "player_added": "Lions D/ST",
+          "player_dropped": "Bills D/ST",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-23T08:19:55.617000Z",
+          "team": "Pepperdine Pangolins",
+          "owner": "Jasper Bowles",
+          "player_added": "Patriots D/ST",
+          "player_dropped": "Broncos D/ST",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-23T08:19:55.617000Z",
+          "team": "TRUNDLE NATION",
+          "owner": "McGowin Jernigan",
+          "player_added": "Texans D/ST",
+          "player_dropped": "Packers D/ST",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-23T08:19:55.617000Z",
+          "team": "Pepperdine Pangolins",
+          "owner": "Jasper Bowles",
+          "player_added": "Mack Hollins",
+          "player_dropped": null,
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-23T08:19:55.617000Z",
+          "team": "Ocala Bankers",
+          "owner": "Ryan Miller",
+          "player_added": "Raheim Sanders",
+          "player_dropped": "Romeo Doubs",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-23T08:19:55.617000Z",
+          "team": "Glendale Guinea Pigs",
+          "owner": "Jake Turner",
+          "player_added": "Fernando Mendoza",
+          "player_dropped": "Chig Okonkwo",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-23T08:19:55.617000Z",
+          "team": "TRUNDLE NATION",
+          "owner": "McGowin Jernigan",
+          "player_added": "Elic Ayomanor",
+          "player_dropped": "Jaylen Wright",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-23T08:19:55.617000Z",
+          "team": "Pepperdine Pangolins",
+          "owner": "Jasper Bowles",
+          "player_added": "Justin Herbert",
+          "player_dropped": null,
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-23T08:19:55.617000Z",
+          "team": "Ocala Bankers",
+          "owner": "Ryan Miller",
+          "player_added": "Quentin Johnston",
+          "player_dropped": "Sione Vaki",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-23T08:19:55.617000Z",
+          "team": "Glendale Guinea Pigs",
+          "owner": "Jake Turner",
+          "player_added": "Harrison Wallace III",
+          "player_dropped": "Tank Dell",
+          "type": "Waiver",
+          "bid_amount": 0
+        },
         {
           "date": "2026-12-22T13:04:23.509000Z",
           "team": "Pepperdine Pangolins",

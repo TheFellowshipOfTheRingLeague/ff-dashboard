@@ -18982,17 +18982,17 @@
               "points": 0
             },
             {
-              "name": "Tank Dell",
+              "name": "Harrison Wallace III",
               "position": "WR",
               "slot": "BE",
-              "pro_team": "HOU",
+              "pro_team": "ARI",
               "points": 0
             },
             {
-              "name": "Chig Okonkwo",
-              "position": "TE",
+              "name": "Fernando Mendoza",
+              "position": "QB",
               "slot": "BE",
-              "pro_team": "WSH",
+              "pro_team": "LV",
               "points": 0
             }
           ]
@@ -19069,13 +19069,6 @@
               "points": 0
             },
             {
-              "name": "Broncos D/ST",
-              "position": "D/ST",
-              "slot": "D/ST",
-              "pro_team": "DEN",
-              "points": 0
-            },
-            {
               "name": "Zach Charbonnet",
               "position": "RB",
               "slot": "BE",
@@ -19108,6 +19101,27 @@
               "position": "WR",
               "slot": "RB/WR/TE",
               "pro_team": "HOU",
+              "points": 0
+            },
+            {
+              "name": "Justin Herbert",
+              "position": "QB",
+              "slot": "BE",
+              "pro_team": "LAC",
+              "points": 0
+            },
+            {
+              "name": "Mack Hollins",
+              "position": "WR",
+              "slot": "BE",
+              "pro_team": "NE",
+              "points": 0
+            },
+            {
+              "name": "Patriots D/ST",
+              "position": "D/ST",
+              "slot": "D/ST",
+              "pro_team": "NE",
               "points": 0
             }
           ]
@@ -19674,7 +19688,7 @@
             {
               "name": "Seahawks D/ST",
               "position": "D/ST",
-              "slot": "D/ST",
+              "slot": "BE",
               "pro_team": "SEA",
               "points": 0
             },
@@ -19728,24 +19742,24 @@
               "points": 0
             },
             {
-              "name": "Bills D/ST",
-              "position": "D/ST",
-              "slot": "BE",
-              "pro_team": "BUF",
-              "points": 0
-            },
-            {
-              "name": "Sione Vaki",
-              "position": "RB",
-              "slot": "BE",
-              "pro_team": "DET",
-              "points": 0
-            },
-            {
-              "name": "Romeo Doubs",
+              "name": "Quentin Johnston",
               "position": "WR",
               "slot": "BE",
-              "pro_team": "NE",
+              "pro_team": "LAC",
+              "points": 0
+            },
+            {
+              "name": "Raheim Sanders",
+              "position": "RB",
+              "slot": "BE",
+              "pro_team": "CLE",
+              "points": 0
+            },
+            {
+              "name": "Lions D/ST",
+              "position": "D/ST",
+              "slot": "D/ST",
+              "pro_team": "DET",
               "points": 0
             }
           ]
@@ -19757,7 +19771,7 @@
             {
               "name": "Saquon Barkley",
               "position": "RB",
-              "slot": "BE",
+              "slot": "RB",
               "pro_team": "PHI",
               "points": 0
             },
@@ -19799,14 +19813,14 @@
             {
               "name": "Jacory Croskey-Merritt",
               "position": "RB",
-              "slot": "RB",
+              "slot": "BE",
               "pro_team": "WSH",
               "points": 0
             },
             {
               "name": "DK Metcalf",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "PIT",
               "points": 0
             },
@@ -19860,17 +19874,17 @@
               "points": 0
             },
             {
-              "name": "Jaylen Wright",
-              "position": "RB",
-              "slot": "BE",
-              "pro_team": "MIA",
+              "name": "Elic Ayomanor",
+              "position": "WR",
+              "slot": "WR",
+              "pro_team": "TEN",
               "points": 0
             },
             {
-              "name": "Packers D/ST",
+              "name": "Texans D/ST",
               "position": "D/ST",
               "slot": "D/ST",
-              "pro_team": "GB",
+              "pro_team": "HOU",
               "points": 0
             }
           ]
