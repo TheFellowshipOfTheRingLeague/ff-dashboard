@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:26:07.232949Z",
+  "generated_at": "2026-12-24T19:21:00.316754Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -7375,6 +7375,51 @@
         }
       ],
       "waiver_adds": [
+        {
+          "date": "2026-12-24T18:07:54.282000Z",
+          "team": "Ocala Bankers",
+          "owner": "Ryan Miller",
+          "player_added": "Juwan Johnson",
+          "player_dropped": "Kyle Pitts Sr.",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-24T15:09:00.876000Z",
+          "team": "TRUNDLE NATION",
+          "owner": "McGowin Jernigan",
+          "player_added": "Emanuel Wilson",
+          "player_dropped": null,
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-24T15:08:29.792000Z",
+          "team": "TRUNDLE NATION",
+          "owner": "McGowin Jernigan",
+          "player_added": null,
+          "player_dropped": "Saquon Barkley",
+          "type": "Drop",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-24T14:02:25.022000Z",
+          "team": "The Laestrygonian Giants",
+          "owner": "Carly Schnable",
+          "player_added": "Gunnar Helm",
+          "player_dropped": "Keaton Mitchell",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
+        {
+          "date": "2026-12-24T14:01:02.041000Z",
+          "team": "The Laestrygonian Giants",
+          "owner": "Carly Schnable",
+          "player_added": "Chargers D/ST",
+          "player_dropped": "Chiefs D/ST",
+          "type": "Free Agent",
+          "bid_amount": 0
+        },
         {
           "date": "2026-12-23T12:54:28.562000Z",
           "team": "Ocala Bankers",

@@ -18893,7 +18893,7 @@
             {
               "name": "Omarion Hampton",
               "position": "RB",
-              "slot": "RB/WR/TE",
+              "slot": "RB",
               "pro_team": "LAC",
               "points": 0
             },
@@ -18907,7 +18907,7 @@
             {
               "name": "Emeka Egbuka",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "TB",
               "points": 0
             },
@@ -18956,14 +18956,14 @@
             {
               "name": "C.J. Stroud",
               "position": "QB",
-              "slot": "QB",
+              "slot": "BE",
               "pro_team": "HOU",
               "points": 0
             },
             {
               "name": "Chase Brown",
               "position": "RB",
-              "slot": "RB",
+              "slot": "RB/WR/TE",
               "pro_team": "CIN",
               "points": 0
             },
@@ -18984,14 +18984,14 @@
             {
               "name": "Harrison Wallace III",
               "position": "WR",
-              "slot": "BE",
+              "slot": "WR",
               "pro_team": "ARI",
               "points": 0
             },
             {
               "name": "Fernando Mendoza",
               "position": "QB",
-              "slot": "BE",
+              "slot": "QB",
               "pro_team": "LV",
               "points": 0
             }
@@ -19236,17 +19236,17 @@
               "points": 0
             },
             {
-              "name": "Keaton Mitchell",
-              "position": "RB",
-              "slot": "BE",
+              "name": "Chargers D/ST",
+              "position": "D/ST",
+              "slot": "D/ST",
               "pro_team": "LAC",
               "points": 0
             },
             {
-              "name": "Chiefs D/ST",
-              "position": "D/ST",
-              "slot": "D/ST",
-              "pro_team": "KC",
+              "name": "Gunnar Helm",
+              "position": "TE",
+              "slot": "BE",
+              "pro_team": "TEN",
               "points": 0
             }
           ]
@@ -19681,7 +19681,7 @@
             {
               "name": "Deebo Samuel Sr.",
               "position": "WR",
-              "slot": "WR",
+              "slot": "BE",
               "pro_team": "SF",
               "points": 0
             },
@@ -19695,7 +19695,7 @@
             {
               "name": "Jalen Coker",
               "position": "WR",
-              "slot": "BE",
+              "slot": "WR",
               "pro_team": "CAR",
               "points": 0
             },
@@ -19728,13 +19728,6 @@
               "points": 0
             },
             {
-              "name": "Kyle Pitts Sr.",
-              "position": "TE",
-              "slot": "TE",
-              "pro_team": "ATL",
-              "points": 0
-            },
-            {
               "name": "Dylan Sampson",
               "position": "RB",
               "slot": "BE",
@@ -19761,6 +19754,13 @@
               "slot": "D/ST",
               "pro_team": "DET",
               "points": 0
+            },
+            {
+              "name": "Juwan Johnson",
+              "position": "TE",
+              "slot": "TE",
+              "pro_team": "NO",
+              "points": 0
             }
           ]
         },
@@ -19768,13 +19768,6 @@
           "owner": "McGowin Jernigan",
           "score": 0,
           "lineup": [
-            {
-              "name": "Saquon Barkley",
-              "position": "RB",
-              "slot": "RB",
-              "pro_team": "PHI",
-              "points": 0
-            },
             {
               "name": "Nico Collins",
               "position": "WR",
@@ -19834,7 +19827,7 @@
             {
               "name": "Harold Fannin Jr.",
               "position": "TE",
-              "slot": "BE",
+              "slot": "RB/WR/TE",
               "pro_team": "CLE",
               "points": 0
             },
@@ -19848,7 +19841,7 @@
             {
               "name": "Jahmyr Gibbs",
               "position": "RB",
-              "slot": "RB/WR/TE",
+              "slot": "RB",
               "pro_team": "DET",
               "points": 0
             },
@@ -19885,6 +19878,13 @@
               "position": "D/ST",
               "slot": "D/ST",
               "pro_team": "HOU",
+              "points": 0
+            },
+            {
+              "name": "Emanuel Wilson",
+              "position": "RB",
+              "slot": "BE",
+              "pro_team": "SEA",
               "points": 0
             }
           ]
