@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:21:00.316754Z",
+  "generated_at": "2026-12-25T19:09:42.849397Z",
   "league_id": 1485136557,
   "start_year": 2021,
   "current_season_year": 2026,
@@ -6770,8 +6770,8 @@
               "from_team": "Woodland Powerbottoms",
               "to_team": "South-of-America Scallywags",
               "points_since_trade": 45.8,
-              "games_since_trade": 3,
-              "ppg_since_trade": 15.27
+              "games_since_trade": 4,
+              "ppg_since_trade": 11.45
             },
             {
               "player": "Chris Rodriguez Jr.",
@@ -6818,9 +6818,9 @@
               "player": "Kyle Monangai",
               "from_team": "Marietta Money Launderers",
               "to_team": "South-of-America Scallywags",
-              "points_since_trade": 36.9,
-              "games_since_trade": 3,
-              "ppg_since_trade": 12.3
+              "points_since_trade": 40.5,
+              "games_since_trade": 4,
+              "ppg_since_trade": 10.12
             },
             {
               "player": "Denzel Boston",
@@ -6833,11 +6833,11 @@
           ],
           "verdict": {
             "side_totals": {
-              "South-of-America Scallywags": 36.9,
+              "South-of-America Scallywags": 40.5,
               "Marietta Money Launderers": 8.7
             },
             "leader_team": "South-of-America Scallywags",
-            "margin": 28.2
+            "margin": 31.8
           },
           "records_since_trade": {
             "Marietta Money Launderers": {
@@ -7103,9 +7103,9 @@
               "player": "C.J. Stroud",
               "from_team": "South-of-America Scallywags",
               "to_team": "Glendale Guinea Pigs",
-              "points_since_trade": 173.78,
-              "games_since_trade": 7,
-              "ppg_since_trade": 24.83
+              "points_since_trade": 191.84,
+              "games_since_trade": 8,
+              "ppg_since_trade": 23.98
             },
             {
               "player": "Aaron Rodgers",
@@ -7134,11 +7134,11 @@
           ],
           "verdict": {
             "side_totals": {
-              "Glendale Guinea Pigs": 326.98,
+              "Glendale Guinea Pigs": 345.04,
               "South-of-America Scallywags": 83.4
             },
             "leader_team": "Glendale Guinea Pigs",
-            "margin": 243.58
+            "margin": 261.64
           },
           "records_since_trade": {
             "South-of-America Scallywags": {
@@ -7169,16 +7169,16 @@
               "from_team": "Ocala Bankers",
               "to_team": "TRUNDLE NATION",
               "points_since_trade": 11.8,
-              "games_since_trade": 8,
-              "ppg_since_trade": 1.48
+              "games_since_trade": 9,
+              "ppg_since_trade": 1.31
             },
             {
               "player": "Roschon Johnson",
               "from_team": "TRUNDLE NATION",
               "to_team": "Ocala Bankers",
               "points_since_trade": 5.1,
-              "games_since_trade": 8,
-              "ppg_since_trade": 0.64
+              "games_since_trade": 9,
+              "ppg_since_trade": 0.57
             }
           ],
           "verdict": {
@@ -7347,18 +7347,18 @@
               "player": "Matthew Golden",
               "from_team": "Ocala Bankers",
               "to_team": "O'Malleys Alley Cats",
-              "points_since_trade": 219.9,
-              "games_since_trade": 12,
-              "ppg_since_trade": 18.33
+              "points_since_trade": 222.1,
+              "games_since_trade": 13,
+              "ppg_since_trade": 17.08
             }
           ],
           "verdict": {
             "side_totals": {
               "Ocala Bankers": 205.8,
-              "O'Malleys Alley Cats": 219.9
+              "O'Malleys Alley Cats": 222.1
             },
             "leader_team": "O'Malleys Alley Cats",
-            "margin": 14.1
+            "margin": 16.3
           },
           "records_since_trade": {
             "O'Malleys Alley Cats": {
